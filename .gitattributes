@@ -1,0 +1,2 @@
+Model_Checkpoints/**/*.h5 filter=lfs diff=lfs merge=lfs -text
+Model_Checkpoints/*.zip filter=lfs diff=lfs merge=lfs -text
